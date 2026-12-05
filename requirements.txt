@@ -1,0 +1,12 @@
+# Versões EXATAS validadas: venv limpo, Python 3.12.3, instalação só deste arquivo,
+# pipeline reexecutado do zero + 57 testes passando (ver material_equipe/RELATORIO_FINAL_DE_VALIDACAO.md).
+# scikit-learn deve ser exatamente 1.9.1: é a versão que gerou o modelo .joblib.
+scikit-learn==1.9.1
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+streamlit==1.67.0
+tzdata==2026.6
+pytest==9.2.0

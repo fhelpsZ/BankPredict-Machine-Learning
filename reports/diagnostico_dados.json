@@ -1,0 +1,322 @@
+{
+  "registros": 41188,
+  "colunas": 21,
+  "nulos_pandas_total": 0,
+  "colunas_categoricas": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome",
+    "y"
+  ],
+  "colunas_numericas": [
+    "age",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "alvo": {
+    "contagem": {
+      "no": 36548,
+      "yes": 4640
+    },
+    "percentual": {
+      "no": 88.73,
+      "yes": 11.27
+    }
+  },
+  "acuracia_sempre_no": 0.8873,
+  "unknown": {
+    "job": {
+      "quantidade": 330,
+      "percentual": 0.8
+    },
+    "marital": {
+      "quantidade": 80,
+      "percentual": 0.19
+    },
+    "education": {
+      "quantidade": 1731,
+      "percentual": 4.2
+    },
+    "default": {
+      "quantidade": 8597,
+      "percentual": 20.87
+    },
+    "housing": {
+      "quantidade": 990,
+      "percentual": 2.4
+    },
+    "loan": {
+      "quantidade": 990,
+      "percentual": 2.4
+    }
+  },
+  "taxa_yes_por_default": {
+    "no": 12.88,
+    "unknown": 5.15,
+    "yes": 0.0
+  },
+  "duplicatas": {
+    "linhas_envolvidas": 24,
+    "copias_extras": 12,
+    "pct_da_base": 0.0291,
+    "yes_entre_envolvidas": 2
+  },
+  "pdays": {
+    "qtd_999": 39673,
+    "pct_999": 96.32,
+    "taxa_yes_nunca_contatado": 9.26,
+    "taxa_yes_ja_contatado": 63.83,
+    "max_pdays_real": 27
+  },
+  "taxa_yes_por_poutcome": {
+    "failure": 14.23,
+    "nonexistent": 8.83,
+    "success": 65.11
+  },
+  "duration": {
+    "media_segundos_por_classe": {
+      "no": 220.8,
+      "yes": 553.2
+    },
+    "mediana_segundos_por_classe": {
+      "no": 163.5,
+      "yes": 449.0
+    },
+    "qtd_duration_zero": 4,
+    "yes_com_duration_zero": 0
+  },
+  "correlacao_macro": {
+    "emp.var.rate": {
+      "emp.var.rate": 1.0,
+      "cons.price.idx": 0.775,
+      "cons.conf.idx": 0.196,
+      "euribor3m": 0.972,
+      "nr.employed": 0.907
+    },
+    "cons.price.idx": {
+      "emp.var.rate": 0.775,
+      "cons.price.idx": 1.0,
+      "cons.conf.idx": 0.059,
+      "euribor3m": 0.688,
+      "nr.employed": 0.522
+    },
+    "cons.conf.idx": {
+      "emp.var.rate": 0.196,
+      "cons.price.idx": 0.059,
+      "cons.conf.idx": 1.0,
+      "euribor3m": 0.278,
+      "nr.employed": 0.101
+    },
+    "euribor3m": {
+      "emp.var.rate": 0.972,
+      "cons.price.idx": 0.688,
+      "cons.conf.idx": 0.278,
+      "euribor3m": 1.0,
+      "nr.employed": 0.945
+    },
+    "nr.employed": {
+      "emp.var.rate": 0.907,
+      "cons.price.idx": 0.522,
+      "cons.conf.idx": 0.101,
+      "euribor3m": 0.945,
+      "nr.employed": 1.0
+    }
+  },
+  "corr_nr_employed": {
+    "emp.var.rate": 0.907,
+    "cons.price.idx": 0.522,
+    "cons.conf.idx": 0.101,
+    "euribor3m": 0.945
+  },
+  "descritivas_numericas": {
+    "age": {
+      "count": 41188.0,
+      "mean": 40.024,
+      "std": 10.421,
+      "min": 17.0,
+      "25%": 32.0,
+      "50%": 38.0,
+      "75%": 47.0,
+      "max": 98.0
+    },
+    "duration": {
+      "count": 41188.0,
+      "mean": 258.285,
+      "std": 259.279,
+      "min": 0.0,
+      "25%": 102.0,
+      "50%": 180.0,
+      "75%": 319.0,
+      "max": 4918.0
+    },
+    "campaign": {
+      "count": 41188.0,
+      "mean": 2.568,
+      "std": 2.77,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 56.0
+    },
+    "pdays": {
+      "count": 41188.0,
+      "mean": 962.475,
+      "std": 186.911,
+      "min": 0.0,
+      "25%": 999.0,
+      "50%": 999.0,
+      "75%": 999.0,
+      "max": 999.0
+    },
+    "previous": {
+      "count": 41188.0,
+      "mean": 0.173,
+      "std": 0.495,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 7.0
+    },
+    "emp.var.rate": {
+      "count": 41188.0,
+      "mean": 0.082,
+      "std": 1.571,
+      "min": -3.4,
+      "25%": -1.8,
+      "50%": 1.1,
+      "75%": 1.4,
+      "max": 1.4
+    },
+    "cons.price.idx": {
+      "count": 41188.0,
+      "mean": 93.576,
+      "std": 0.579,
+      "min": 92.201,
+      "25%": 93.075,
+      "50%": 93.749,
+      "75%": 93.994,
+      "max": 94.767
+    },
+    "cons.conf.idx": {
+      "count": 41188.0,
+      "mean": -40.503,
+      "std": 4.628,
+      "min": -50.8,
+      "25%": -42.7,
+      "50%": -41.8,
+      "75%": -36.4,
+      "max": -26.9
+    },
+    "euribor3m": {
+      "count": 41188.0,
+      "mean": 3.621,
+      "std": 1.734,
+      "min": 0.634,
+      "25%": 1.344,
+      "50%": 4.857,
+      "75%": 4.961,
+      "max": 5.045
+    },
+    "nr.employed": {
+      "count": 41188.0,
+      "mean": 5167.036,
+      "std": 72.252,
+      "min": 4963.6,
+      "25%": 5099.1,
+      "50%": 5191.0,
+      "75%": 5228.1,
+      "max": 5228.1
+    }
+  },
+  "categorias": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "education": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "day_of_week": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "poutcome": [
+      "failure",
+      "nonexistent",
+      "success"
+    ]
+  }
+}

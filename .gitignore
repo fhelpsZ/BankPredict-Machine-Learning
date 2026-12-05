@@ -1,0 +1,50 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Testes e caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs e registros de previsões
+logs/*
+!logs/.gitkeep
+
+# Dados de validação e arquivos temporários
+reports/evidencias/*.csv
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ferramentas auxiliares locais
+.agents/
+data/raw/bank-marketing.zip
+
+# Materiais acadêmicos de apresentação em grupo
+/apresentacao/
+/material_equipe/
+/Slides.pdf
+/reports/roteiro_apresentacao.md
+
+# Materiais acadêmicos de apresentação em grupo
+/apresentacao/
+/material_equipe/
+/Slides.pdf
+/reports/roteiro_apresentacao.md

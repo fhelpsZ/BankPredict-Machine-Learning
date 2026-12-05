@@ -1,0 +1,65 @@
+{
+  "experimento_id": 6,
+  "versao_modelo": "exp6-82ac0d4e6e",
+  "algoritmo": "Regressão Logística",
+  "alteracao": "DADOS: oversampling aleatório da classe 'yes' (só no treino)",
+  "hiperparametros": "{'C': 1.0, 'max_iter': 1000, 'n_jobs': None, 'random_state': 42, 'solver': 'lbfgs'}",
+  "sha256_arquivo": "82ac0d4e6e674281f3ec0b4a59f811250defcb1da3536b35c6e043c5aed071c4",
+  "treinado_em": "2026-11-27T08:55:36-03:00",
+  "semente": 42,
+  "limiar_decisao": 0.5,
+  "n_treino_usado": 58476,
+  "n_teste": 8238,
+  "hash_indices_teste": "173f1ef8a4909d55d0975bb5f564acd35f1347636788d10ed0aefe9104765f09",
+  "colunas_entrada": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "colunas_excluidas_vazamento": [
+    "duration"
+  ],
+  "metricas_teste": {
+    "accuracy": 0.8363680504976936,
+    "precision": 0.36988847583643125,
+    "recall": 0.6433189655172413,
+    "f1": 0.4697088906372935,
+    "roc_auc": 0.8009634151375065,
+    "pr_auc": 0.46025877121079384,
+    "tn": 6293,
+    "fp": 1017,
+    "fn": 331,
+    "tp": 597
+  },
+  "criterio_selecao": "f1_cv",
+  "escolha_por_criterio": {
+    "f1_cv": 6,
+    "pr_auc_cv": 3
+  },
+  "cv_pr_auc_media": 0.44390074582112116,
+  "cv_f1_media": 0.4490717370852287,
+  "versoes_dependencias": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "tempo_treino_s": 0.82
+}

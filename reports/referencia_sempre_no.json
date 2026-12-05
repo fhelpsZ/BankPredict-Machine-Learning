@@ -1,0 +1,11 @@
+{
+  "descricao": "Classificador que sempre prevê 'no' no conjunto de teste",
+  "accuracy": 0.8873512988589464,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "tn": 7310,
+  "fp": 0,
+  "fn": 928,
+  "tp": 0
+}
